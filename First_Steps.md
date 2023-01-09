@@ -9,24 +9,28 @@ Also add some stuff to make the stack work.
 
 void setup()
 {
+    //read memory and restore 
     knx.readMemory();
 
     if (knx.configured())
     {
         //read parameters and setup your device
     }
-        
-    knx.start(); //start stack
+    
+    //start stack
+    knx.start(); 
 }
 
 void loop()
 {
+    //needed to do knx stuff
     knx.loop();
 
+    //do nothing if not configured
     if (!knx.configured()) 
-        return; //do nothing if not configured
+        return; 
 
-    //do some stuff
+    //do some stuff if your device is configured
 }
 
 ```

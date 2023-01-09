@@ -9,7 +9,8 @@ You can finde them in your `platformio.ini`.
 |DBG_TRACE|||
 |KNX_BUTTON|Pin Number for ProgButton||
 |KNX_DEBUG_SERIAL|Serial where debug logs will be printed. Only if *KNX_NO_PRINT* is not defined.||
-|KNX_FLASH_SIZE|Size of Flash. Must be  multiple of 4096. Only if *USE_RP2040_EEPROM_EMULATION* is not defined.|**yes**|
+|KNX_FLASH_OFFSET|Offset in Flash where the UserFlash starts. Must be a multiple of 4096||
+|KNX_FLASH_SIZE|Size of UserFlash. Must be  multiple of 4096. Only if *USE_RP2040_EEPROM_EMULATION* is not defined.||
 |KNX_LED|Pin Number for ProgLED. Also used for fatal Error display.||
 |KNX_NO_AUTOMATIC_GLOBAL_INSTANCE|Stack won't create the knx instance automaticly. You need to create it manually.||
 |KNX_NO_DEFAULT_UART|Create a knx instance without set *KNX_SERIAL*.||
@@ -18,9 +19,11 @@ You can finde them in your `platformio.ini`.
 |KNX_SERIAL|Serial to the BCU. Default is platform specific Serial.||
 |KNX_WAIT_FOR_ADDR|After seeing a L2 packet start, stay in loop until address bytes are received and the AK/NAK packet is sent.||
 |LWIP_DONT_PROVIDE_BYTEORDER_FUNCTIONS|Core won't provide byteorder functions. Stack provides those already.|**yes**|
-|NCN5120|||
+|NCN5120|Implements function to stop the chip.||
 |NO_KNX_CONFIG|||
 |PIO_FRAMEWORK_ARDUINO_ENABLE_RTTI||**yes**|
+|PROG_BTN_PRESS_MIN_MILLIS|Time the Prog-Button must be pressed minimal.||
+|PROG_BTN_PRESS_MAX_MILLIS|Time the Prog-Button must be pressed maximal.||
 |SMALL_GROUPOBJECT|Reduces the size of each GroupObject from 19 Bytes to 8 Bytes.||
 |USERDATA_SAVE_SIZE|||
 |USE_BINSEARCH|Activate binary search in GroupAddressTable. Is faster with many different GroupAddresses.||
