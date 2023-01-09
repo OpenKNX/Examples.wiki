@@ -19,6 +19,7 @@ You can finde them in your `platformio.ini`.
 |KNX_SERIAL|Serial to the BCU. Default is platform specific Serial.||
 |KNX_WAIT_FOR_ADDR|After seeing a L2 packet start, stay in loop until address bytes are received and the AK/NAK packet is sent.||
 |LWIP_DONT_PROVIDE_BYTEORDER_FUNCTIONS|Core won't provide byteorder functions. Stack provides those already.|**yes**|
+|MASK_VERSION|Define your [Mask Version](https://github.com/thewhobox/KNX_Test/wiki/Create_Project#mask-version).|**yes**|
 |NCN5120|Implements function to stop the chip.||
 |NO_KNX_CONFIG|Don't automaticly include the correct medium for your Mask Version.||
 |PIO_FRAMEWORK_ARDUINO_ENABLE_RTTI|Required for RP2040|**yes**|
