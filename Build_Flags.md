@@ -12,7 +12,7 @@ You can finde them in your `platformio.ini`.
 |KNX_FLASH_OFFSET|Offset in Flash where the UserFlash starts. Must be a multiple of 4096||
 |KNX_FLASH_SIZE|Size of UserFlash. Must be  multiple of 4096. Only if *USE_RP2040_EEPROM_EMULATION* is not defined.||
 |KNX_LED|Pin Number for ProgLED. Also used for fatal Error display.||
-|KNX_NO_AUTOMATIC_GLOBAL_INSTANCE|Stack won't create the knx instance automaticly. You need to create it manually.||
+|[KNX_NO_AUTOMATIC_GLOBAL_INSTANCE](https://github.com/thewhobox/KNX_Test/wiki/Build_Flags#knx_no_automatic_global_instance)|Stack won't create the knx instance automaticly. You need to create it manually.||
 |KNX_NO_DEFAULT_UART|Create a knx instance without set *KNX_SERIAL*.||
 |KNX_NO_SPI|Don't include SPI library||
 |KNX_NO_PRINT|Don't print debug messages to *KNX_DEBUG_SERIAL*.||
