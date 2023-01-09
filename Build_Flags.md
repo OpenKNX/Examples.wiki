@@ -20,8 +20,8 @@ You can finde them in your `platformio.ini`.
 |KNX_WAIT_FOR_ADDR|After seeing a L2 packet start, stay in loop until address bytes are received and the AK/NAK packet is sent.||
 |LWIP_DONT_PROVIDE_BYTEORDER_FUNCTIONS|Core won't provide byteorder functions. Stack provides those already.|**yes**|
 |NCN5120|Implements function to stop the chip.||
-|NO_KNX_CONFIG|||
-|PIO_FRAMEWORK_ARDUINO_ENABLE_RTTI||**yes**|
+|NO_KNX_CONFIG|Don't automaticly include the correct medium for your Mask Version.||
+|PIO_FRAMEWORK_ARDUINO_ENABLE_RTTI|Required for RP2040|**yes**|
 |PROG_BTN_PRESS_MIN_MILLIS|Time the Prog-Button must be pressed minimal.||
 |PROG_BTN_PRESS_MAX_MILLIS|Time the Prog-Button must be pressed maximal.||
 |SMALL_GROUPOBJECT|Reduces the size of each GroupObject from 19 Bytes to 8 Bytes.||
