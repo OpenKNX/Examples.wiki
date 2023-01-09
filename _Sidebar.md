@@ -4,8 +4,9 @@
 * **[Create new Project](https://github.com/thewhobox/KNX_Test/wiki/Create_Project)**
 * **[Get started with the Stack](https://github.com/thewhobox/KNX_Test/wiki/First_Steps)**
 * **[Prog Button/LED](https://github.com/thewhobox/KNX_Test/wiki/Prog_Mode)**
-* **[Callbacks](https://github.com/thewhobox/KNX_Test/wiki/Callbacks)**
+* **[Parameters](https://github.com/thewhobox/KNX_Test/wiki/Parameters)**
 
-# Additional Steps
+# Additional Information
 
+* **[Build Flags](https://github.com/thewhobox/KNX_Test/wiki/Build_Flags)**
 * **[OpenKNX Stack](https://github.com/thewhobox/KNX_Test/wiki/OpenKNX_Stack)**

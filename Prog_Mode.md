@@ -1,6 +1,6 @@
 # Handle the Prog-Mode
 
-In order to set the Physical Address of your device you must handle a Prog-Button and set a Prog-LED.  
+In order to set the Physical Address of your device you must define a Prog-Button and Prog-LED.  
 
 <table>
     <tr><th>Type</th><th>Method</th></tr>
@@ -9,7 +9,7 @@ In order to set the Physical Address of your device you must handle a Prog-Butto
         <td><a href="#calling-buttonpin">Calling buttonPin</a></td>
     </tr>
     <tr>
-        <td><a href="#build-flags-button">Build Flag</a></td>
+        <td><a href="#build-flag-button">Build Flag</a></td>
     </tr>
     <tr>
         <td rowspan=3>Prog-LED</td>
