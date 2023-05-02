@@ -42,7 +42,7 @@ build_flags =
 	-DPIO_FRAMEWORK_ARDUINO_ENABLE_RTTI
 	-DLWIP_DONT_PROVIDE_BYTEORDER_FUNCTIONS
 	-DMASK_VERSION=0x07B0
-    -DKNX_BUTTON=24
+	-DKNX_BUTTON=24
 ```
 
 
@@ -63,7 +63,7 @@ build_flags =
 	-DPIO_FRAMEWORK_ARDUINO_ENABLE_RTTI
 	-DLWIP_DONT_PROVIDE_BYTEORDER_FUNCTIONS
 	-DMASK_VERSION=0x07B0
-    -DKNX_LED=24
+	-DKNX_LED=24
 ```
 ##### Callbacks
 If you want to display the prog mode other than just a led pin you can add callbacks to `setProgLedOnCallback` and `setProgLedOffCallback`.  
